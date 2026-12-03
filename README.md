@@ -28,7 +28,11 @@ Use Node.js 24 for the included checks. Optional hosted AI review needs a truste
 npm run dev
 ```
 
-Record a first observation. Open http://127.0.0.1:3000 in a browser. 
+Open http://127.0.0.1:3000 in the same browser you will use for the reload. An example plant is selected on first launch.
+
+1. Open **Choose plant**, tap **Add a plant**, enter a fictional plant name and species, then tap **Add plant**.
+2. Tap **Log entry**, choose **Soil observation**, enter a note you will recognize, and tap **Save entry**.
+3. Reload the page. Check that your plant name is still selected and the note appears on its timeline.
 
 ### Developer entry points
 
